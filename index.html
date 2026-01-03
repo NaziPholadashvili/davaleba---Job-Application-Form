@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+
+    <form action="/server_address" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name">
+        </fieldset>
+
+        <fieldset>
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+        </fieldset>
+
+        <fieldset>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="+995 599 xx xx xx">
+        </fieldset>
+
+        <fieldset>
+            <legend>Job Details</legend>
+            <label for="position">Position Applied For</label>
+            <select name="position" id="position">
+                <option value="Frontend Dev">Frontend Dev</option>
+                <option value="Backend Dev">Backend Dev</option>
+                <option value="Full Stack Dev">Full Stack Dev</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Experience Level</legend>
+
+            <input type="radio" id="junior" name="level" value="junior">
+            <label for="junior">Junior</label>
+
+            <input type="radio" id="mid-level" name="level" value="mid-level">
+            <label for="mid-level">Mid-Level</label>
+
+            <input type="radio" id="senior" name="level" value="senior">
+            <label for="senior">Senior</label>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Skills</legend>
+
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="js" name="skills" value="js">
+            <label for="js">JS</label>
+
+            <input type="checkbox" id="python" name="skills" value="python">
+            <label for="python">Python</label>
+
+            <input type="checkbox" id="react" name="skills" value="react">
+            <label for="react">React</label>
+
+
+        </fieldset>
+    </form>
+
+    <label for="resume">Resume Upload</label><br>
+    <input type="file" id="resume" name="resume" accept="application/pdf" required><br>
+
+
+    <label for="coverLetter">Cover Letter</label><br>
+    <textarea id="coverLetter" name="coverLetter" rows="5" placeholder="Write cover letter here"></textarea><br>
+
+    <input type="checkbox" id="terms" name="terms" value="terms" required />
+    <label for="terms">Terms and Conditions</label><br>
+
+
+
+    <button type="submit" value="Apply Now">Send Application</button>
+
+
+</body>
+
+</html>
